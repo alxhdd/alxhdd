@@ -4,7 +4,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Silkscreen&letterSpacing=&pause=5000&color=FF4081&center=true&vCenter=true&width=435&lines=Hi%2C+I'm+Aleksa+%F0%9F%91%8B)](https://git.io/typing-svg)
 
 <p align="center">
-  <b>AI systems engineer, ex-founder, and unapologetic automation addict. I build agentic systems from the ground up: with frameworks or without, on whatever model fits the job. Memory comes first.</b>
+  <b>AI systems engineer, ex-founder, huge agentic memory geek, and unapologetic automation addict. I build agentic systems from the ground up: with frameworks or without, on whatever model fits the job. Memory comes first.</b>
 </p>
 
 
