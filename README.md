@@ -23,17 +23,39 @@ I also like finding out where the edges are: small models on CPU-only boxes, con
 Before this I wore a lot of hats: founded and ran an IoT startup for 5.5 years, managed cloud infra, shipped full-scale apps, raised EU grants, and helped bring 5G to Denmark. I'm neurodivergent and I thrive in predictable chaos.
 <br>
 
-### 🔦 Spotlight: Daimonion
+### 🔦 Spotlight
 
-<!-- TODO: link the repo here once it's public, and pin it on the profile -->
-A spin-your-own-assistant kit. Kisuke is mine; Daimonion is how you build yours.
+<div align="center">
 
-- **A kernel you make your own.** Start from a portable kernel and give it your assistant's identity, memory, and rules.
-- **Runs on what you already pay for.** Host adapters plug your assistant into the AI tools you already use, so it works off your existing subscriptions instead of a new API bill.
-- **Memory at the core.** One memory follows you from tool to tool, so you stop re-explaining yourself in every new chat.
-- **Yours.** Your server, your data, your rules. Open source.
+<a href="https://daimonion.dev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/daimonion-logo-light.svg">
+    <img src="assets/daimonion-logo.svg" alt="Daimonion" width="240">
+  </picture>
+</a>
 
-*Status: in active development.*
+**Your command center for every AI tool. Frictionless. Entirely yours.**
+
+Work in Claude Code, Codex or Grok, or all three at once. What one learns, they all know.
+
+[daimonion.dev](https://daimonion.dev) · [repo](https://github.com/alxhdd/daimonion) · [how the memory works](https://daimonion.dev/memory) · [roadmap](https://daimonion.dev/releases)
+
+<br>
+
+**One memory, every tool.** Each session is captured as it happens, and the next one starts briefed.
+
+**It talks to you.** A morning briefing, reminders, questions when it is unsure, and a chat of its own.
+
+**A dashboard that is yours.** See what it knows and why, and set the rules no model can change.
+
+<!-- A screenshot of the dashboard goes here once there is one to show. -->
+
+<sub>Underneath: models propose, the kernel applies · a correction never overwrites · a hard wall between personal and work · <a href="https://github.com/alxhdd/daimonion#design-decisions">all design decisions</a></sub>
+
+<sub><i>In active development.</i></sub>
+
+</div>
+
 <br>
 
 ### 🧪 Where it comes from: Kisuke
